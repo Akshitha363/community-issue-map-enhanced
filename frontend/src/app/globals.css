@@ -1,0 +1,87 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+@import "leaflet.markercluster/dist/MarkerCluster.css";
+@import "leaflet.markercluster/dist/MarkerCluster.Default.css";
+
+@theme inline {
+  --color-civic-primary: #0f4c5c;
+  --color-civic-primary-dark: #0a3540;
+  --color-civic-accent: #1e8a7e;
+  --color-civic-amber: #d97706;
+  --color-civic-surface: #f8fafc;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+html,
+body {
+  background-color: #f8fafc;
+  color: #0f172a;
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Accessible focus outlines */
+:focus-visible {
+  outline: 2px solid #0f4c5c;
+  outline-offset: 2px;
+}
+
+/* Custom Leaflet pin styling */
+.cim-pin-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.cim-pin {
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px 9999px 9999px 0;
+  transform: rotate(-45deg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.25);
+  transition: transform 0.15s ease;
+}
+
+.cim-pin:hover {
+  transform: rotate(-45deg) scale(1.1);
+}
+
+.cim-pin > span {
+  transform: rotate(45deg);
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 10px;
+  letter-spacing: -0.02em;
+}
+
+/* Cluster styling to match civic palette */
+.marker-cluster-small,
+.marker-cluster-medium,
+.marker-cluster-large {
+  background-color: rgba(15, 76, 92, 0.22);
+}
+
+.marker-cluster-small div,
+.marker-cluster-medium div,
+.marker-cluster-large div {
+  background-color: #0f4c5c;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+/* Keep Leaflet controls neatly beneath modals and navbars */
+.leaflet-container {
+  font-family: inherit;
+  z-index: 1;
+}
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.15);
+}
+.leaflet-popup-content {
+  margin: 12px 14px;
+}
