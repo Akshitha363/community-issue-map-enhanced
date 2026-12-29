@@ -37,7 +37,7 @@ export function Navbar() {
 
   const navLinkClass = (href: string) => {
     const active = pathname === href || (href !== '/' && pathname.startsWith(href));
-    return `inline-flex items-center gap-1.5 rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
+    return `inline-flex items-center gap-1.5 whitespace-nowrap rounded-lg px-2.5 py-2 text-sm font-medium transition-colors ${
       active
         ? 'bg-[#0f4c5c]/10 text-[#0f4c5c]'
         : 'text-slate-600 hover:bg-slate-100 hover:text-slate-900'

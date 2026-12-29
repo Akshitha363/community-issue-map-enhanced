@@ -58,6 +58,7 @@ export function DistributionCharts({
                   innerRadius={52}
                   outerRadius={82}
                   paddingAngle={3}
+                  isAnimationActive={false}
                 >
                   {nonZeroStatus.map((entry) => (
                     <Cell

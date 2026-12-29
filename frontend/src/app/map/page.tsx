@@ -107,7 +107,7 @@ export default function IssueMapPage() {
             Showing only moderator-approved issues with generalized approximate locations.
           </p>
         </div>
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <div className="inline-flex rounded-lg border border-slate-200 bg-white p-1" role="group" aria-label="View mode">
             <button
               type="button"
